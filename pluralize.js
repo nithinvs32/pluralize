@@ -309,6 +309,10 @@
     // Other irregular rules.
     ['ox', 'oxen'],
     ['axe', 'axes'],
+    ['fuse', 'fuses'],
+    ['excuse', 'excuses'],
+    ['refuse', 'refuses'],
+    ['lens', 'lenses'],
     ['die', 'dice'],
     ['yes', 'yeses'],
     ['foot', 'feet'],
